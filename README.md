@@ -1,7 +1,5 @@
 # Stockfish 19 Pro
 
-Try asking Claude how to compile it into an APK, I can't upload the APK because it's too big
-
 
 An offline Android chess analysis and playing application powered by the **Stockfish 19 Native C++ (ARM64)** engine and a Grandmaster-level opening database.
 
