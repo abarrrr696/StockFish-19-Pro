@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Stockfish 19</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="status">
+    <span id="statusDot" class="dot-ind"></span>
+    <span id="statusText">Pilih posisi kamu</span>
+  </div>
+  <span id="engineTag" class="sub-info">SF 19</span>
+</div>
+
+<div class="infobar">
+  <span id="openingText" class="opening-name">📖 Posisi Awal</span>
+  <span id="matePill" class="mate-pill"></span>
+</div>
+
+<div id="board" class="board"></div>
+
+<div class="controls">
+  <button onclick="undoStep()">↩ Undo</button>
+  <button onclick="skipTurn()">⏭ Skip</button>
+  <button class="primary" onclick="openSideModal()">Game Baru</button>
+</div>
+
+<div id="sideModal" class="modal">
+  <div class="modal-card">
+    <h2>Kamu Main Sebagai Apa?</h2>
+    <p>Aplikasi menjalankan bidak kamu (Opening GM + Stockfish 19), dan kamu menggerakkan bidak musuh.</p>
+    <div class="side-btns">
+      <button class="side-btn white" onclick="startAs('w')">♔ PUTIH</button>
+      <button class="side-btn black" onclick="startAs('b')">♚ HITAM</button>
+    </div>
+  </div>
+</div>
+
+<script src="chess.min.js"></script>
+<script src="zobrist.js"></script>
+<script src="openings.js"></script>
+<script src="pieces.js"></script>
+<script src="engine.js"></script>
+</body>
+</html>
