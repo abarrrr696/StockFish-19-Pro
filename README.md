@@ -44,4 +44,4 @@ Proyek ini didistribusikan di bawah lisensi GNU General Public License v3.0 (GPL
  * Database Opening: Disusun dari katalog publik Lichess Chess Openings — domain publik (CC0 1.0).
  * chess.js: Pustaka validasi aturan catur oleh Jeff Hlywa — dilisensikan di bawah BSD-2-Clause.
 
-
+official-stockfish/Stockfish
